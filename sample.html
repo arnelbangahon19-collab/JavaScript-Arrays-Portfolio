@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center; margin:0;">JavaScript Portfolio</h1>
+    <h2 style="text-align: center; margin:0;">Chapter 2: Arrays</h2>
+     <p>
+    This portfolio presents my learning about <b>Arrays in JavaScript</b> from Chapter 2. 
+    It includes notes and examples on creating, accessing, and modifying arrays, as well as 
+    using different array functions. The purpose is to show my understanding of arrays 
+    and how they are applied in programming.
+  </p>
+   
+  <h3>1. Arrays in JavaScript</h3>
+  <meta charset="UTF-8">
+  <pre>
+example 1:
+    var numbers = [];
+    print(numbers.length); 
+
+example 2:
+    var numbers = [1, 2, 3, 4, 5];
+    print(numbers.length); 
+
+example 3:
+    var numbers = new Array();
+    print(numbers.length);
+
+example 4:
+    var mixed = [1, "Joe", true, null];
+
+example 5:
+    var numbers = 3;
+    var arr = [7, 4, 1776];
+</pre>
+<div id="numbers1"></div>
+<div id="numbers2"></div>
+<div id="numbers3"></div>
+<div id="output"></div>
+<div id="arry"></div>
+<script>
+    var numbers = [];
+    var number1 = numbers.length;
+
+    numbers = [1, 2, 3, 4, 5]; 
+    var number2 = numbers.length;
+
+    var numbers = new Array(10);
+    var number3 = numbers.length;
+
+    var mixed = [1, "Joe", true, null];
+    var result = "";
+    for(var i = 0; i < mixed.length; i++ ){
+        result += " Output" + i + " = " + mixed[i] + "<br>";
+    }
+    var numbers = 3;
+    var arr = [7, 4, 1776]; 
+    var result1 = "Is 'numbers' an array? " + Array.isArray(numbers)+ "<br>";
+        result1 +="       Is 'numbers' an array? " + Array.isArray(arr);
+
+    document.getElementById("numbers1").innerHTML = "Output = " + number1;
+    document.getElementById("numbers2").innerHTML = "Output = " + number2;
+    document.getElementById("numbers3").innerHTML = "Output = " + number3;
+    document.getElementById("output").innerHTML = result;
+     document.getElementById("arry").innerHTML = "Output = " + result1;
+</script>
+<h3>2. Accessing and Writing Array Elements</h3>
+<meta charset="UTF-8">
+<pre>
+example 1:    
+    var nums = [];
+    for (var i = 0; i < 5; i++) {
+    nums[i] = i + 1;}
+    print(nums);
+
+example 2:
+    var sum = nums[0] + nums[1] + nums[2];
+    print(sum);
+
+example 3:
+    var numbers = [1,2,3,5,8,13,21];
+    var sum = 0;
+    for (var i = 0; i < numbers.length; ++i) {
+    sum += numbers[i];}
+    print(sum);
+</pre>
+<div id = "Result"></div>
+<div id = "Sum"></div>
+<div id = "Sum1"></div>
+<script>
+    var nums = [];
+for (var i = 0; i < 5; i++) {
+  nums[i] = i + 1;
+}
+    var sum = nums[0] + nums[1] + nums[2];
+
+var numbers = [1,2,3,5,8,13,21];
+var sum1 = 0;
+for (var i = 0; i < numbers.length; ++i) {
+sum1 += numbers[i];
+}
+
+    document.getElementById("Result").innerHTML = "Output: " + nums;
+    document.getElementById("Sum").innerHTML = "Output: " + sum;
+    document.getElementById("Sum1").innerHTML = "Output: " + sum1;
+
+</script>
+<h3>3.Creating Arrays from Strings</h3>
+<pre>
+example 1:
+    var sentence = "the quick brown fox jumped over the lazy dog";
+    var words = sentence.split(" "); 
+    for (var i = 0; i < words.length; ++i) 
+    { print("word " + i + ": " +words[i]); }
+
+example 2:
+    var nums = [];
+    for (var i = 0; i < 100; ++i) {
+    nums[i] = i+1;}
+    var samenums = nums; 
+    nums[0] = 400;
+    print(samenums[0]);
+</pre>
+<div id = "word"></div>
+<div id = "NUMS"></div>
+<script>
+
+var sentence = "the quick brown fox jumped over the lazy dog";
+var words = sentence.split(" "); 
+var print = "";
+for (var i = 0; i < words.length; ++i) {
+     print +="word " + i + ": " + words[i]+ "<br>"; 
+    }
+    var nums = [];
+for (var i = 0; i < 100; ++i) {
+nums[i] = i+1;
+}
+var samenums = nums; 
+nums[0] = 400;
+
+    document.getElementById("word").innerHTML =print;
+    document.getElementById("NUMS").innerHTML ="Output: "+samenums[0];
+</script>   
+</body>
+</html>
